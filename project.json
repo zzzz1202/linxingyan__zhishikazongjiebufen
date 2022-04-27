@@ -1,6 +1,6 @@
 {
-  "name": "知识卡总结部分",
-  "description": "",
+  "name": "知识卡总结部分模板",
+  "description": "手机端&电脑端知识总结模板",
   "version": "1.0.0",
   "main": "main",
   "input": "src",
