@@ -1,0 +1,15 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+  背景颜色: 白
+ 
+  
+  内容:
+    - 图片: https://static.cleword.cn/uploads/33694b50/18kUoMUfk8tWEkZebnHHh.webp.gif
+        
+  
+    - 图片: https://static.cleword.cn/uploads/33694b50/NBedipHKkRK5Wg_oBmVFJ.webp.gif
+  
+        
+    - 跳转: 01讲解内容
